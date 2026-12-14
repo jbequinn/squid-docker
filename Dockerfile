@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 RUN apk upgrade
 RUN apk add --update --no-cache squid apache2-utils tzdata tini
